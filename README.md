@@ -4,7 +4,7 @@
 - [iTerm2 다운로드](https://iterm2.com/index.html)  : 터미널    
 - [Caffeine](https://www.caffeine-app.net/ko/) : 맥 잠들지 않게 하거나 잠들기 시간 설정 가능.
 - [무비스트 프로](https://movistprime.com/ko/)  : 유료동영상 프레이어
-  - [구형 버전](https://github.com/pupaxjong/Private_Doc/releases/tag//MovistPro)
+  - [구형 버전 2.2.7](https://github.com/pupaxjong/Private_Doc/releases/tag//MovistPro)
 - [Fantastical Calendar](https://flexibits.com/fantastical) : 캘린더 . 앱스토어에서 다운로드 받아도 된다.
 - [GIMP](https://www.gimp.org/) : 사진 편집 앱
 - [izip](https://izip.com/) : macOS 12.4 or later. 압축, 압축 해제. 구형맥에서는 iZip Unarchiver...
