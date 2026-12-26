@@ -45,7 +45,7 @@
 - Lunar : 음력 달력 인거 같은데.... 추천안함.
 - [Lyn](https://www.lynapp.com/) : 유료. 사진작가, 그래픽 아티스트, 웹 디자이너를 위한 가볍고 빠른 macOS용 이미지 브라우저·뷰어
 - [Noty](https://github.com/aimen08/noty) : 알림. 좀더 찾아 봐야 할듯
-  - <img width="446" height="478" alt="image" src="https://github.com/user-attachments/assets/aab68d6a-6f0c-443c-819f-f686b3bf549c" />
+  - <img width="246" height="278" alt="image" src="https://github.com/user-attachments/assets/aab68d6a-6f0c-443c-819f-f686b3bf549c" />
 - [OpenEmu](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-CD-based-games) : 에뮬 게임 에물레이터
 - [Pixelstyle Photo Editor](https://www.effectmatrix.com/mac-appstore/mac-photo-editor-pixelstyle.htm?srsltid=AY6E963k0dq-nSf_ntUWsLOouM13hJPy-1XlQdMBvq2wViCiL5oDBUav) : 편집. 앱스토어에서 다운로드 받으면 된다.
 - SafeInCloud Password Manager : 
