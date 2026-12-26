@@ -68,7 +68,15 @@
 
 ---
 
-<br>
+
+##### [Catalina-10.15.8 에서 사용했던 버전들](https://github.com/pupaxjong/Mac-Utility/releases/tag/Catalina-10.15.8)
+
+
+
+
+---
+
+<br><br>
 
 ## [추천 유틸리티 윈도우즈](https://github.com/pupaxjong/Utility)   
 
