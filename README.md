@@ -19,7 +19,8 @@
 - Microsoft To Do : 앱스토에서 다운로드
 - Paint S : 앱스토에서 다운로드. 그핌판?. <img width="91" height="110" alt="image" src="https://github.com/user-attachments/assets/324c900d-b3c8-438b-8758-f45c8b7bdb9e" />
 - Sublime Text, Sublime Merge
-- TextWrangler
+- [TextWrangler](https://www.barebones.com/products/textwrangler/)  : BBEdit 로 통합됨.  VSCode, SublimeText, NotePad++ 사용권장.
+  - [구형맥일때](https://www.barebones.com/support/bbedit/updates.html#ancient)
 - Visual Studio Code
 
 
