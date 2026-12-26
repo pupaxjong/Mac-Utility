@@ -88,7 +88,7 @@
 
 <br><br>
 
-## [맥 OS 버전별 USB 드라이므 만들기](https://github.com/pupaxjong/MacOS-Installer-Images-Version)
+## [맥 OS 버전별 USB 드라이브 만들기](https://github.com/pupaxjong/MacOS-Installer-Images-Version)
 
 
 ---
