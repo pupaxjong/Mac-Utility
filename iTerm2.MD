@@ -19,4 +19,6 @@ H="raw.githubusercontent"; D="com"; P="ohmyzsh/ohmyzsh/master/tools/install.sh";
     echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
     eval "$(/opt/homebrew/bin/brew shellenv)"
   ```
+
+
   
