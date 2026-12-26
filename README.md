@@ -60,7 +60,7 @@
 - [Universal Media Server](https://www.universalmediaserver.com/) : 유니버설 미디어 서버(UMS)는최소한의 설정으로 오디오, 비디오 및 이미지를 TV, 게임 콘솔, 휴대폰 및 웹 브라우저로 스트리밍하거나 트랜스코딩할 수 있는 무료 오픈 소스(GPL-2.0) DLNA, UPnP 및 HTTP/S 미디어 서버입니다.
 - VLC
 - VOX : 오디오 플레이어
-- EaseUS MobiMover(파일, 폴더 복구 불가능하게 삭제), Do Your Data Recovery (파일 복구 앱)
+- DoYourData Super Eraser(파일, 폴더 복구 불가능하게 삭제), Do Your Data Recovery (파일 복구 앱)
 
 
 
