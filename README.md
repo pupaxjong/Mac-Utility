@@ -10,7 +10,14 @@
 - [Fantastical Calendar](https://flexibits.com/fantastical) : 캘린더 . 앱스토어에서 다운로드 받아도 된다.
 - [GIMP](https://www.gimp.org/) : 사진 편집 앱
 - [izip](https://izip.com/) : macOS 12.4 or later. 압축, 압축 해제. 구형맥에서는 iZip Unarchiver...
-- 
+- Memory Clean : 메모리 상태확인, 메모리 용량 확보하는앱.
+  - <img width="287" height="449" alt="image" src="https://github.com/user-attachments/assets/7fa21fdf-adc9-4562-8be9-a90c17d45622" />
+- [Microsoft Remote Desktop Beta 10.8.4 (2111)](https://learn.microsoft.com/en-us/previous-versions/remote-desktop-client/remote-desktop-macos#what-about-the-mac-beta-client) : 원격데스크톱. 앱스토에는 Windows App 인데.
+  - 베타 버전을 찾기가....
+  - <img width="401" height="617" alt="image" src="https://github.com/user-attachments/assets/7c9630ad-d196-4650-9e47-e7ccf5ca46e5" />
+
+
+
 
 
 
@@ -30,3 +37,6 @@
 - Image Resizer for iOS : ios 용 이미지로 리사이즈 하는앱.
 - [Keka](https://www.keka.io/ko/)  : 압축 전용 앱.
 - [Keyboard Maestro](https://www.keyboardmaestro.com/main/) : 매크로 앱. 유료버전임.
+- Lunar : 음력 달력 인거 같은데.... 추천안함.
+- [Lyn](https://www.lynapp.com/) : 유료. 사진작가, 그래픽 아티스트, 웹 디자이너를 위한 가볍고 빠른 macOS용 이미지 브라우저·뷰어
+- 
