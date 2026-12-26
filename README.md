@@ -6,13 +6,14 @@
 - [무비스트 프로](https://movistprime.com/ko/)  : 유료동영상 프레이어
   - [구형 버전 2.2.7](https://github.com/pupaxjong/Private_Doc/releases/tag//MovistPro)
 - [Fantastical Calendar](https://flexibits.com/fantastical) : 캘린더 . 앱스토어에서 다운로드 받아도 된다.
-- [GIMP](https://www.gimp.org/) : 사진 편집 앱
+- Battery Health
 - [izip](https://izip.com/) : macOS 12.4 or later. 압축, 압축 해제. 구형맥에서는 iZip Unarchiver...
 - Memory Clean : 메모리 상태확인, 메모리 용량 확보하는앱.
   - <img width="287" height="449" alt="image" src="https://github.com/user-attachments/assets/7fa21fdf-adc9-4562-8be9-a90c17d45622" />
 - [Microsoft Remote Desktop Beta 10.8.4 (2111)](https://learn.microsoft.com/en-us/previous-versions/remote-desktop-client/remote-desktop-macos#what-about-the-mac-beta-client) : 원격데스크톱. 앱스토에는 Windows App 인데.
   - 베타 버전을 찾기가....
   - <img width="401" height="617" alt="image" src="https://github.com/user-attachments/assets/7c9630ad-d196-4650-9e47-e7ccf5ca46e5" />
+- Memory Diag
 - Microsoft To Do : 앱스토에서 다운로드
 - Paint S : 앱스토에서 다운로드. 그핌판?. <img width="91" height="110" alt="image" src="https://github.com/user-attachments/assets/324c900d-b3c8-438b-8758-f45c8b7bdb9e" />
 - [Visual Studio Code](https://code.visualstudio.com/)   
@@ -40,6 +41,7 @@
   - 앱스토어에서 Disk Usage Widgets 앱이 좋아 보이는데 Sonoma(14) 이상 버전에서만 사용 가능.
 - Double Commander : 토탈 코멘더 비슷한거
 - [EaseUS MobiMover](https://www.easeus.co.kr/phone-transfer/mobimover-free.html)   : 모바일 기기 <-> pc 로 파일 전송 앱
+- [GIMP](https://www.gimp.org/) : 사진 편집 앱
 - [Hex Fiend](https://hexfiend.com/) : 16진수 편집기. 앱스토어에서 다운로드한다.
 - [IINA](https://iina.io/) : mpv 엔진 기반의 무료 오픈소스 macOS 미디어 플레이어
 - Image Resizer for iOS : ios 용 이미지로 리사이즈 하는앱.
