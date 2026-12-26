@@ -16,8 +16,10 @@
   - 베타 버전을 찾기가....
   - <img width="401" height="617" alt="image" src="https://github.com/user-attachments/assets/7c9630ad-d196-4650-9e47-e7ccf5ca46e5" />
 - Microsoft To Do : 앱스토에서 다운로드
-- Paint S : 앱스토에서 다운로드. 그핌판?
-- 
+- Paint S : 앱스토에서 다운로드. 그핌판?. <img width="91" height="110" alt="image" src="https://github.com/user-attachments/assets/324c900d-b3c8-438b-8758-f45c8b7bdb9e" />
+- Sublime Text, Sublime Merge
+- TextWrangler
+- Visual Studio Code
 
 
 
@@ -33,7 +35,7 @@
 - [Alfred](https://www.alfredapp.com/)   : Spotlight 검색보다 상위 앱. 앱스토어에서 다운로드 받아도 된다.
 - [Singer Song Reader](https://filehippo.com/mac/download_singer-song-reader/)  : 가사 찾기?
 - [Adapter](https://adapter.macupdate.com/)  : 동영상 변환 앱. 오디오 추출기능과 gif 만들기도 됨.
-- ArcSoft Photo+ 이미지 뷰어 : 지원중단된듯.. 구버전 찾아서 설치
+- ArcSoft Photo+ 이미지 뷰어 : 지원중단된듯.. 구버전 찾아서 설치.  <img width="122" height="112" alt="image" src="https://github.com/user-attachments/assets/48d19c57-1c73-4556-a377-4bcde062b311" />
 - [EaseUS MobiMover](https://www.easeus.co.kr/phone-transfer/mobimover-free.html)   : 모바일 기기 <-> pc 로 파일 전송 앱
 - [Hex Fiend](https://hexfiend.com/) : 16진수 편집기. 앱스토어에서 다운로드한다.
 - [IINA](https://iina.io/) : mpv 엔진 기반의 무료 오픈소스 macOS 미디어 플레이어
@@ -46,12 +48,20 @@
   - <img width="446" height="478" alt="image" src="https://github.com/user-attachments/assets/aab68d6a-6f0c-443c-819f-f686b3bf549c" />
 - [OpenEmu](https://github.com/OpenEmu/OpenEmu/wiki/User-guide:-CD-based-games) : 에뮬 게임 에물레이터
 - [Pixelstyle Photo Editor](https://www.effectmatrix.com/mac-appstore/mac-photo-editor-pixelstyle.htm?srsltid=AY6E963k0dq-nSf_ntUWsLOouM13hJPy-1XlQdMBvq2wViCiL5oDBUav) : 편집. 앱스토어에서 다운로드 받으면 된다.
-- SafeInCloud Password Manager
-- SD Card Formatter
-- Series Comic Viewer : 네이버 웹툰 보기
-- SketchBook : 그림판 같은것
-- Skitch : 스냅샷
+- SafeInCloud Password Manager : 
+- SD Card Formatter : 
+- SketchBook : 그림판 같은것 <img width="117" height="126" alt="image" src="https://github.com/user-attachments/assets/5153b8db-b128-48a3-931b-e868a3e93005" />
+- Skitch : 스냅샷.  <img width="120" height="121" alt="image" src="https://github.com/user-attachments/assets/e37981eb-59ad-4756-b102-38c38747a236" />
 - Snapheal : <img width="140" height="180" alt="image" src="https://github.com/user-attachments/assets/036068d9-88d6-43e0-b147-1786e711e6df" />
 - Sourcetree : git.
-- 
+- StuffIt Expander : 파인더. <img width="144" height="137" alt="image" src="https://github.com/user-attachments/assets/5beca6aa-33af-40e8-9d11-9036a5fe8d8a" />
+- Todoist : <img width="85" height="98" alt="image" src="https://github.com/user-attachments/assets/288411ad-2597-45d2-b740-56c6588af25f" />
+- Trello
+- [Universal Media Server](https://www.universalmediaserver.com/) : 유니버설 미디어 서버(UMS)는최소한의 설정으로 오디오, 비디오 및 이미지를 TV, 게임 콘솔, 휴대폰 및 웹 브라우저로 스트리밍하거나 트랜스코딩할 수 있는 무료 오픈 소스(GPL-2.0) DLNA, UPnP 및 HTTP/S 미디어 서버입니다.
+- VLC
+- VOX : 오디오 플레이어
+
+
+
+ 
   
