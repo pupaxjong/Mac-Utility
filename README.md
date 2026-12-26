@@ -1,2 +1,32 @@
-# Mac-Utility
-맥용 유틸리티 앱
+# 맥용 유틸리티 앱
+
+- [iTerm2 다운로드](https://iterm2.com/index.html)  : 터미널    
+- [appcleaner 다운로드](https://freemacsoft.net/appcleaner/)  : 앱스토에 있는것 보다 이게 나은거 같다.
+- [Caffeine](https://www.caffeine-app.net/ko/) : 맥 잠들지 않게 하거나 잠들기 시간 설정 가능.
+- [Disk Diag](https://disk-diag.apponic.com/mac/) : 디스크 용량 확인하는것
+  - 앱스토어에서 Disk Usage Widgets 앱이 좋아 보이는데 Sonoma(14) 이상 버전에서만 사용 가능.
+- [Dash](https://kapeli.com/dash) : Dash는 Mac에서 200개 이상의 API 문서 세트에 즉시 오프라인으로 액세스할 수 있도록 해줍니다.
+- [무비스트](https://movistprime.com/ko/)  : 동영상 프레이어
+- [Fantastical Calendar](https://flexibits.com/fantastical) : 캘린더 . 앱스토어에서 다운로드 받아도 된다.
+- [GIMP](https://www.gimp.org/) : 사진 편집 앱
+- [izip](https://izip.com/) : macOS 12.4 or later. 압축, 압축 해제. 구형맥에서는 iZip Unarchiver...
+- 
+
+
+
+
+---
+
+<br><br>
+
+### etc
+- [Alfred](https://www.alfredapp.com/)   : Spotlight 검색보다 상위 앱. 앱스토어에서 다운로드 받아도 된다.
+- [Singer Song Reader](https://filehippo.com/mac/download_singer-song-reader/)  : 가사 찾기?
+- [Adapter](https://adapter.macupdate.com/)  : 동영상 변환 앱. 오디오 추출기능과 gif 만들기도 됨.
+- ArcSoft Photo+ 이미지 뷰어 : 지원중단된듯.. 구버전 찾아서 설치
+- [EaseUS MobiMover](https://www.easeus.co.kr/phone-transfer/mobimover-free.html)   : 모바일 기기 <-> pc 로 파일 전송 앱
+- [Hex Fiend](https://hexfiend.com/) : 16진수 편집기. 앱스토어에서 다운로드한다.
+- [IINA](https://iina.io/) : mpv 엔진 기반의 무료 오픈소스 macOS 미디어 플레이어
+- Image Resizer for iOS : ios 용 이미지로 리사이즈 하는앱.
+- [Keka](https://www.keka.io/ko/)  : 압축 전용 앱.
+- [Keyboard Maestro](https://www.keyboardmaestro.com/main/) : 매크로 앱. 유료버전임.
