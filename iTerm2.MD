@@ -1,4 +1,9 @@
 # iTerm2 설치
+
+```sh
+H="iterm2"; D="com"; curl -fL "https://${H}.${D}/downloads/stable/latest" -o ~/Downloads/iterm2.zip && unzip -q ~/Downloads/iterm2.zip -d /Applications/ && rm ~/Downloads/iterm2.zip
+```
+
 기본적인거 설치하기
 
 - OH MY SZH 설치
