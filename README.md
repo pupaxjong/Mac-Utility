@@ -15,7 +15,7 @@
   - <img width="401" height="617" alt="image" src="https://github.com/user-attachments/assets/7c9630ad-d196-4650-9e47-e7ccf5ca46e5" />
 - Microsoft To Do : 앱스토에서 다운로드
 - Paint S : 앱스토에서 다운로드. 그핌판?. <img width="91" height="110" alt="image" src="https://github.com/user-attachments/assets/324c900d-b3c8-438b-8758-f45c8b7bdb9e" />
-- Visual Studio Code
+- [Visual Studio Code](https://code.visualstudio.com/)
 
 
 
