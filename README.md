@@ -6,7 +6,8 @@
 - [Disk Diag](https://disk-diag.apponic.com/mac/) : 디스크 용량 확인하는것
   - 앱스토어에서 Disk Usage Widgets 앱이 좋아 보이는데 Sonoma(14) 이상 버전에서만 사용 가능.
 - [Dash](https://kapeli.com/dash) : Dash는 Mac에서 200개 이상의 API 문서 세트에 즉시 오프라인으로 액세스할 수 있도록 해줍니다.
-- [무비스트](https://movistprime.com/ko/)  : 동영상 프레이어
+- [무비스트 프로](https://movistprime.com/ko/)  : 유료동영상 프레이어
+  - [구형 버전](https://github.com/pupaxjong/Private_Doc/releases/tag//MovistPro)
 - [Fantastical Calendar](https://flexibits.com/fantastical) : 캘린더 . 앱스토어에서 다운로드 받아도 된다.
 - [GIMP](https://www.gimp.org/) : 사진 편집 앱
 - [izip](https://izip.com/) : macOS 12.4 or later. 압축, 압축 해제. 구형맥에서는 iZip Unarchiver...
