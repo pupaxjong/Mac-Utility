@@ -1,11 +1,8 @@
 # 맥용 유틸리티 앱
 
-- [iTerm2 다운로드](https://iterm2.com/index.html)  : 터미널    
 - [appcleaner 다운로드](https://freemacsoft.net/appcleaner/)  : 앱스토에 있는것 보다 이게 나은거 같다.
+- [iTerm2 다운로드](https://iterm2.com/index.html)  : 터미널    
 - [Caffeine](https://www.caffeine-app.net/ko/) : 맥 잠들지 않게 하거나 잠들기 시간 설정 가능.
-- [Disk Diag](https://disk-diag.apponic.com/mac/) : 디스크 용량 확인하는것
-  - 앱스토어에서 Disk Usage Widgets 앱이 좋아 보이는데 Sonoma(14) 이상 버전에서만 사용 가능.
-- [Dash](https://kapeli.com/dash) : Dash는 Mac에서 200개 이상의 API 문서 세트에 즉시 오프라인으로 액세스할 수 있도록 해줍니다.
 - [무비스트 프로](https://movistprime.com/ko/)  : 유료동영상 프레이어
   - [구형 버전](https://github.com/pupaxjong/Private_Doc/releases/tag//MovistPro)
 - [Fantastical Calendar](https://flexibits.com/fantastical) : 캘린더 . 앱스토어에서 다운로드 받아도 된다.
@@ -31,13 +28,13 @@
 <br><br>
 
 ### etc
-- Sublime Text, Sublime Merge
-- [TextWrangler](https://www.barebones.com/products/textwrangler/)  : BBEdit 로 통합됨.  VSCode 사용권장.
-  - [구형맥일때](https://www.barebones.com/support/bbedit/updates.html#ancient)
 - [Alfred](https://www.alfredapp.com/)   : Spotlight 검색보다 상위 앱. 앱스토어에서 다운로드 받아도 된다.
-- [Singer Song Reader](https://filehippo.com/mac/download_singer-song-reader/)  : 가사 찾기?
 - [Adapter](https://adapter.macupdate.com/)  : 동영상 변환 앱. 오디오 추출기능과 gif 만들기도 됨.
 - ArcSoft Photo+ 이미지 뷰어 : 지원중단된듯.. 구버전 찾아서 설치.  <img width="122" height="112" alt="image" src="https://github.com/user-attachments/assets/48d19c57-1c73-4556-a377-4bcde062b311" />
+- [Dash](https://kapeli.com/dash) : Dash는 Mac에서 200개 이상의 API 문서 세트에 즉시 오프라인으로 액세스할 수 있도록 해줍니다.
+- [Disk Diag](https://disk-diag.apponic.com/mac/) : 디스크 용량 확인하는것
+  - 앱스토어에서 Disk Usage Widgets 앱이 좋아 보이는데 Sonoma(14) 이상 버전에서만 사용 가능.
+- Double Commander : 토탈 코멘더 비슷한거
 - [EaseUS MobiMover](https://www.easeus.co.kr/phone-transfer/mobimover-free.html)   : 모바일 기기 <-> pc 로 파일 전송 앱
 - [Hex Fiend](https://hexfiend.com/) : 16진수 편집기. 앱스토어에서 다운로드한다.
 - [IINA](https://iina.io/) : mpv 엔진 기반의 무료 오픈소스 macOS 미디어 플레이어
@@ -52,11 +49,15 @@
 - [Pixelstyle Photo Editor](https://www.effectmatrix.com/mac-appstore/mac-photo-editor-pixelstyle.htm?srsltid=AY6E963k0dq-nSf_ntUWsLOouM13hJPy-1XlQdMBvq2wViCiL5oDBUav) : 편집. 앱스토어에서 다운로드 받으면 된다.
 - SafeInCloud Password Manager : 
 - SD Card Formatter : 
+- [Singer Song Reader](https://filehippo.com/mac/download_singer-song-reader/)  : 가사 찾기?
 - SketchBook : 그림판 같은것 <img width="117" height="126" alt="image" src="https://github.com/user-attachments/assets/5153b8db-b128-48a3-931b-e868a3e93005" />
 - Skitch : 스냅샷.  <img width="120" height="121" alt="image" src="https://github.com/user-attachments/assets/e37981eb-59ad-4756-b102-38c38747a236" />
 - Snapheal : <img width="140" height="180" alt="image" src="https://github.com/user-attachments/assets/036068d9-88d6-43e0-b147-1786e711e6df" />
 - Sourcetree : git.
 - StuffIt Expander : 파인더. <img width="144" height="137" alt="image" src="https://github.com/user-attachments/assets/5beca6aa-33af-40e8-9d11-9036a5fe8d8a" />
+- Sublime Text, Sublime Merge
+- [TextWrangler](https://www.barebones.com/products/textwrangler/)  : BBEdit 로 통합됨.  VSCode 사용권장.
+  - [구형맥일때](https://www.barebones.com/support/bbedit/updates.html#ancient)
 - Todoist : <img width="85" height="98" alt="image" src="https://github.com/user-attachments/assets/288411ad-2597-45d2-b740-56c6588af25f" />
 - Trello
 - [Universal Media Server](https://www.universalmediaserver.com/) : 유니버설 미디어 서버(UMS)는최소한의 설정으로 오디오, 비디오 및 이미지를 TV, 게임 콘솔, 휴대폰 및 웹 브라우저로 스트리밍하거나 트랜스코딩할 수 있는 무료 오픈 소스(GPL-2.0) DLNA, UPnP 및 HTTP/S 미디어 서버입니다.
