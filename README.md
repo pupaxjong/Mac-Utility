@@ -13,7 +13,7 @@
 - [Microsoft Remote Desktop Beta 10.8.4 (2111)](https://learn.microsoft.com/en-us/previous-versions/remote-desktop-client/remote-desktop-macos#what-about-the-mac-beta-client) : 원격데스크톱. 앱스토에는 Windows App 인데.
   - 베타 버전을 찾기가....
   - <img width="401" height="617" alt="image" src="https://github.com/user-attachments/assets/7c9630ad-d196-4650-9e47-e7ccf5ca46e5" />
-- Memory Diag
+- Memory Diag : 앱스토어에서 다운로드. Memory Clean 같은 기능인데.. 수동으로 메모리 클린 버튼이 없는거 같다.
 - Microsoft To Do : 앱스토에서 다운로드
 - Paint S : 앱스토에서 다운로드. 그핌판?. <img width="91" height="110" alt="image" src="https://github.com/user-attachments/assets/324c900d-b3c8-438b-8758-f45c8b7bdb9e" />
 - [Visual Studio Code](https://code.visualstudio.com/)   
