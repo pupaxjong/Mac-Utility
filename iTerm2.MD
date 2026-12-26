@@ -1,7 +1,7 @@
 # iTerm2 설치
 기본적인거 설치하기
 
-- OH MY SZh 설치
+- OH MY SZH 설치
 ```sh
 H="raw.githubusercontent"; D="com"; P="ohmyzsh/ohmyzsh/master/tools/install.sh"; sh -c "$(curl -fsSL "https://${H}.${D}/${P}")"
 ```
