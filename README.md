@@ -84,7 +84,7 @@
 
 <br>
 
-### [Catalina-10.15.8 에서 사용했던 버전들](https://github.com/pupaxjong/Mac-Utility/releases/tag/Catalina-10.15.8)
+### [Catalina-10.15.8 에서 사용했던 버전들](https://github.com/pupaxjong/Mac-Utility/releases/tag/Catalina-10.15.8)
 
 
 
