@@ -118,21 +118,27 @@ Tier 3는 정상적인 사용을 보장하지 않는 환경이다.
 
 설치 명령어:
 
-`xcode-select --install`
+```sh
+xcode-select --install
+```
 
 ### 5.2 설치 경로
 
 Intel Mac의 기본 Homebrew 설치 경로는 다음과 같다.
 
-`/usr/local`
+```sh
+/usr/local
+```
 
 Homebrew 저장소의 일반적인 위치는 다음과 같다.
 
-`/usr/local/Homebrew`
+```sh
+/usr/local/Homebrew
+```
 
 실행 파일 경로:
 
-`/usr/local/bin/brew`
+```sh/usr/local/bin/brew```
 
 ### 5.3 버전 확인
 
