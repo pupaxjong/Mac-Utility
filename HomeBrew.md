@@ -126,25 +126,23 @@ xcode-select --install
 
 Intel Mac의 기본 Homebrew 설치 경로는 다음과 같다.
 
-```sh
-/usr/local
-```
+`/usr/local`
 
 Homebrew 저장소의 일반적인 위치는 다음과 같다.
 
-```sh
-/usr/local/Homebrew
-```
+`/usr/local/Homebrew`
 
 실행 파일 경로:
 
-```sh/usr/local/bin/brew```
+`sh/usr/local/bin/brew`
 
 ### 5.3 버전 확인
 
 설치 후 다음 명령어로 버전을 확인한다.
 
-`brew --version`
+```sh
+brew --version
+```
 
 ### 5.4 자동 업데이트 주의
 
@@ -156,7 +154,9 @@ Homebrew 6.0.22를 유지해야 한다면 자동 업데이트에 주의해야 �
 
 현재 터미널 세션에 적용하는 명령어:
 
-`export HOMEBREW_NO_AUTO_UPDATE=1`
+```sh
+export HOMEBREW_NO_AUTO_UPDATE=1
+```
 
 이 설정은 자동 업데이트를 억제하지만, 수동 `brew update` 실행이나 모든 저장소 변경을 차단하는 것은 아니다.
 
