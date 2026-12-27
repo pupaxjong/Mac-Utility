@@ -28,5 +28,7 @@ H="raw.githubusercontent"; D="com"; P="ohmyzsh/ohmyzsh/master/tools/install.sh";
     eval "$(/opt/homebrew/bin/brew shellenv)"
   ```
 
+  <br>
 
+  - [인텍 맥용 Home Brew 설치 참조](HomeBrew.md)
   
