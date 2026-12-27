@@ -11,7 +11,7 @@ H="iterm2"; D="com"; curl -fL "https://${H}.${D}/downloads/stable/latest" -o ~/D
 H="raw.githubusercontent"; D="com"; P="ohmyzsh/ohmyzsh/master/tools/install.sh"; sh -c "$(curl -fsSL "https://${H}.${D}/${P}")"
 ```
 
-- [git 패키지 다운로드)(https://sourceforge.net/projects/git-osx-installer/files/)
+- [git 패키지 다운로드](https://sourceforge.net/projects/git-osx-installer/files/)
 
 
 - HomeBrew 설치
