@@ -13,6 +13,7 @@ H="raw.githubusercontent"; D="com"; P="ohmyzsh/ohmyzsh/master/tools/install.sh";
 
 - HomeBrew 설치
   - 인텔 맥 : 개발종료 되어서 터미널에서 설치 불가능. MacPort 를 설치하라고 하는데 별루다.
+    - [6.0.22 버전 설치 - 소노마에서도 사용가능](https://github.com/Homebrew/brew/releases/tag/6.0.22)
   - Apple Silicon processors
   
   ```sh
