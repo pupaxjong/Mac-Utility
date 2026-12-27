@@ -29,4 +29,8 @@ H="raw.githubusercontent"; D="com"; P="ohmyzsh/ohmyzsh/master/tools/install.sh";
 
   - [인텍 맥용 Home Brew 설치 참조](HomeBrew.md)
   
-- [git 패키지 다운로드](https://sourceforge.net/projects/git-osx-installer/files/)
+- Home Brew 로 git 을 설치
+  ```sh
+  brew install git
+  ```
+  - 안될 경우 패키지를 다운받아서 설치 : [git 패키지 다운로드](https://sourceforge.net/projects/git-osx-installer/files/)
