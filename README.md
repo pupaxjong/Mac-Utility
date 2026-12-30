@@ -16,7 +16,7 @@
 - Memory Diag : 앱스토어에서 다운로드. Memory Clean 같은 기능인데.. 수동으로 메모리 클린 버튼이 없는거 같다.
 - Microsoft To Do : 앱스토에서 다운로드
 - Paint S : 앱스토에서 다운로드. 그핌판?. <img width="91" height="110" alt="image" src="https://github.com/user-attachments/assets/324c900d-b3c8-438b-8758-f45c8b7bdb9e" />
-- [Visual Studio Code](https://code.visualstudio.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)   
   터미널에서 설치하기
   ```sh
   brew install --cask visual-studio-code
