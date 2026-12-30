@@ -7,7 +7,7 @@
 - [무비스트 프로](https://movistprime.com/ko/)  : 유료동영상 프레이어
   - [구형 버전 2.2.7](https://github.com/pupaxjong/Private_Doc/releases/tag//MovistPro)
 - [Fantastical Calendar](https://flexibits.com/fantastical) : 캘린더 . 앱스토어에서 다운로드 받아도 된다.
-- Battery Health
+- Battery Health : 앱스토어에서 설치
 - [izip](https://izip.com/) : macOS 12.4 or later. 압축, 압축 해제. 구형맥에서는 iZip Unarchiver...
 - Memory Clean : 메모리 상태확인, 메모리 용량 확보하는앱.
   - <img width="287" height="449" alt="image" src="https://github.com/user-attachments/assets/7fa21fdf-adc9-4562-8be9-a90c17d45622" />
