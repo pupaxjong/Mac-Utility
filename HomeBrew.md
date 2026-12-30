@@ -37,36 +37,7 @@ Intel Mac에서 macOS Catalina부터 Sequoia까지 공통으로 사용할 Homebr
 
 ---
 
-## 3. Catalina에서 Homebrew 6.0.22 사용
-
-### 기본 정보
-
-| 항목 | 내용 |
-|---|---|
-| 운영체제 | macOS Catalina 10.15 |
-| CPU | Intel x86_64 |
-| Homebrew | 6.0.22 |
-| 출시일 | 2026년 9월 5일 |
-| 설치 경로 | `/usr/local` |
-| 공식 배포 | 해당 |
-| 현재 공식 지원 | 종료 |
-| 실행 가능성 | 비공식적으로 사용 가능 |
-
-### 공식 배포 버전과 공식 지원의 차이
-
-Homebrew 6.0.22는 Homebrew 프로젝트에서 공식적으로 배포한 버전이다.
-
-그러나 이것이 Catalina에서 현재 공식 지원된다는 의미는 아니다.
-
-**결론:**
-
-- Catalina에서 사용할 구버전으로 Homebrew 6.0.22를 선택할 수 있다.
-- Homebrew 7.0 이상은 Catalina에서 실행할 수 없다.
-- Homebrew 6.0.22 사용 시에도 패키지별 호환성을 확인해야 한다.
-
----
-
-## 4. Homebrew 7.0 이후 변경 사항
+## 3. Homebrew 7.0 이후 변경 사항
 
 2026년 9월 13일 Homebrew 7.0.0이 출시되면서 지원 정책이 변경되었다.
 
@@ -92,9 +63,9 @@ Tier 3는 정상적인 사용을 보장하지 않는 환경이다.
 
 ---
 
-## 5. Homebrew 설치 및 관리 시 주의사항
+## 4. Homebrew 설치 및 관리 시 주의사항
 
-### 5.1 개발자 도구
+### 4.1 개발자 도구
 
 패키지를 소스에서 컴파일해야 하는 경우 Xcode Command Line Tools가 필요할 수 있다.
 
@@ -104,7 +75,7 @@ Tier 3는 정상적인 사용을 보장하지 않는 환경이다.
 xcode-select --install
 ```
 
-### 5.2 설치 경로
+### 4.2 설치 경로
 
 Intel Mac의 기본 Homebrew 설치 경로는 다음과 같다.
 
@@ -118,7 +89,7 @@ Homebrew 저장소의 일반적인 위치는 다음과 같다.
 
 `sh/usr/local/bin/brew`
 
-### 5.3 버전 확인
+### 4.3 버전 확인
 
 설치 후 다음 명령어로 버전을 확인한다.
 
@@ -126,7 +97,7 @@ Homebrew 저장소의 일반적인 위치는 다음과 같다.
 brew --version
 ```
 
-### 5.4 자동 업데이트 주의
+### 4.4 자동 업데이트 주의
 
 Homebrew 6.0.22를 유지해야 한다면 자동 업데이트에 주의해야 한다.
 
@@ -142,7 +113,7 @@ export HOMEBREW_NO_AUTO_UPDATE=1
 
 이 설정은 자동 업데이트를 억제하지만, 수동 `brew update` 실행이나 모든 저장소 변경을 차단하는 것은 아니다.
 
-### 5.5 패키지 호환성
+### 4.5 패키지 호환성
 
 Homebrew 6.0.22를 설치했더라도 최신 패키지가 Catalina에서 실행되는 것은 아니다.
 
@@ -158,7 +129,7 @@ Homebrew 6.0.22를 설치했더라도 최신 패키지가 Catalina에서 실행�
 
 ---
 
-## 6. 권장 운영 방식
+## 5. 권장 운영 방식
 
 ### 방식 A: 모든 macOS에서 동일 버전 사용
 
@@ -202,7 +173,7 @@ Homebrew 6.0.22를 설치했더라도 최신 패키지가 Catalina에서 실행�
 
 ---
 
-## 7. 공식 자료 및 참고 링크
+## 6. 공식 자료 및 참고 링크
 
 ### Homebrew 공식 사이트
 
@@ -232,26 +203,9 @@ https://brew.sh/2026/09/13/homebrew-7.0.0/
 
 https://docs.brew.sh/Support-Tiers
 
+
 ### Intel Mac용 Homebrew 6.0.22 설치 참고
 
 https://gist.github.com/ijagjeet/72b6c0c3174af38500cd4baf28c2c02c
 
----
-
-## 8. 최종 요약
-
-| 구분 | 결론 |
-|---|---|
-| 대상 CPU | Intel x86_64 |
-| 대상 macOS | Catalina 10.15 ~ Sequoia 15 |
-| 공통 추천 Homebrew | **6.0.22** |
-| Catalina에서 6.0.22 실행 | 비공식적으로 가능 |
-| Catalina에서 Homebrew 7.x | 실행 불가 |
-| Catalina 공식 지원 | 종료 |
-| Intel Mac 최신 Homebrew | Tier 3 환경 |
-| 권장 설치 경로 | `/usr/local` |
-| 업데이트 관리 | 자동 업데이트 방지 권장 |
-| 배포 전 검증 | 필수 |
-
-**최종 결론:** Intel Mac에서 Catalina부터 Sequoia까지 Homebrew 환경을 통합 관리하려면 6.0.22를 공통 버전 후보로 사용할 수 있다. 다만 공식 지원과 패키지 호환성이 보장되지 않으므로 각 운영체제에서 실제 설치 테스트를 거쳐야 한다.
 
