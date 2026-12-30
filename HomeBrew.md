@@ -15,11 +15,8 @@ Intel Mac에서 macOS Catalina부터 Sequoia까지 공통으로 사용할 Homebr
 
 - **Homebrew 6.0.22:** Homebrew 프로젝트에서 공식 배포한 버전
 - **Catalina 10.15:** 현재 공식 지원 종료
-- **Homebrew 7.0 이상:** Catalina 실행 지원 중단
 - **Intel Mac:** Homebrew 7.0부터 Tier 3로 분류
 - **패키지 설치:** Homebrew 자체 실행과 별개로 호환성 확인 필요
-
-Homebrew 6.0.22는 Catalina에서 비공식적으로 실행할 수 있는 것으로 알려져 있지만, 모든 기능과 패키지의 정상 작동이 보장되는 것은 아니다.
 
 ---
 
