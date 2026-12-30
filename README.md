@@ -21,6 +21,10 @@
   1. VS Code를 실행한 뒤 상단 메뉴의 보기 > 명령 팔레트(단축키 Cmd + Shift + P)를 엽니다.
   2. 입력창에 Shell Command: Install 'code' command in PATH를 검색해서 클릭합니다.
 - [MacShot](https://macshot.io/), [Github](https://github.com/sw33tLie/macshot) : 캡쳐 & 편집, 화면녹화, Sonoma(14) 이후 지원. HomeBrew 로 설치가능
+  ```sh
+  brew install --cask macshot
+  ```
+
 
 
 
