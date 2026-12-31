@@ -1,6 +1,7 @@
 # 맥용 유틸리티 앱
 
 - [appcleaner 다운로드](https://freemacsoft.net/appcleaner/)  : 앱스토에 있는것 보다 이게 나은거 같다.
+- Battery Monitor : 앱스토에서 검색해서 설치.
 - [iTerm2 다운로드](https://iterm2.com/index.html)  : 터미널   
   [iTerm2 터미널에서 설치및 HomeBrew, git 설치](iTerm2.MD)   
 - [Caffeine](https://www.caffeine-app.net/ko/) : 맥 잠들지 않게 하거나 잠들기 시간 설정 가능.
