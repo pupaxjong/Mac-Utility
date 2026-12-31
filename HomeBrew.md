@@ -187,13 +187,14 @@ https://github.com/Homebrew/brew
 
 https://github.com/Homebrew/brew/tree/6.0.22
 
-### Homebrew 6.0.22 ZIP 다운로드
+### Homebrew 6.0.22 소스코드 ZIP 다운로드
 
 https://github.com/Homebrew/brew/archive/refs/tags/6.0.22.zip
 
 ### Homebrew 공식 릴리스 목록
 
 https://github.com/Homebrew/brew/releases
+[6.0.22 패키지 다운로드](https://github.com/Homebrew/brew/releases?page=3#release-6.0.22)
 
 ### Homebrew 7.0.0 공식 발표
 
